@@ -25,6 +25,9 @@ body .header {
   align-items: center;
   backdrop-filter: blur(32px);
 }
+body.framex .header {
+  margin-top: 32px;
+}
 body .header * {
   display: flex;
   flex-direction: row;
